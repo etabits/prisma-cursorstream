@@ -1,3 +1,10 @@
+> [!CAUTION]
+> **This repository is deprecated and no longer maintained.**
+> 
+> Prisma 8 is released now with the ability to [stream a result](https://github.com/prisma/orm/issues/5055#issuecomment-7994257469).
+
+
+
 # prisma-cursorstream
 
 Prisma Stream Client Extension (Cursor-based Implementation)
